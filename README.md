@@ -42,3 +42,37 @@ GROQ_API_KEY=your_actual_groq_api_key_here
 
 # 6️⃣ Run the chatbot
 streamlit run app.py
+
+After running the last command, open the local URL shown (something like http://localhost:8501) in your browser 🚀
+
+🧩 Project Structure
+Saketh_ChatBot/
+│
+├── app.py                # Streamlit UI for the chatbot
+├── chatbot_logic.py      # LLM logic and response generation
+├── requirements.txt      # Project dependencies
+├── .env                  # API key (excluded from Git)
+├── .gitignore            # Files to ignore in Git
+└── README.md             # Project documentation
+
+⚙️ Technologies Used
+| Component              | Technology                  |
+| ---------------------- | --------------------------- |
+| Frontend               | Streamlit                   |
+| Backend                | Python                      |
+| AI Model               | Groq Llama 3.1 (8B Instant) |
+| Framework              | LangChain                   |
+| Environment Management | python-dotenv               |
+| Version Control        | Git + GitHub                |
+
+💡 Future Enhancements
+🗣️ Add voice input and output (speech-to-text + text-to-speech)
+🧮 Add memory and context persistence across chats
+📈 Add analytics dashboard with user interaction stats
+🌐 Deploy on Streamlit Cloud or Hugging Face Spaces
+
+🪪 Author
+👤 Saketh Varma
+📧 sakethsriramvarma123@gmail.com
+🌐 
+
