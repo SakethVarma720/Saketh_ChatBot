@@ -1,27 +1,3 @@
-# import streamlit as st
-# from chatbot_logic import llm
-# from langchain_core.messages import HumanMessage
-
-
-# st.set_page_config(page_title="Saketh's BOT", page_icon="🤖")
-# st.title("👻 Saketh's BOT")
-
-# if "message_history" not in st.session_state:
-#     st.session_state['message_history'] = []
-
-# user_input = st.chat_input("Type your message...")
-
-# if user_input:
-#     st.session_state['message_history'].append({'role':'user','content':user_input})
-#     with st.chat_message('user'):
-#       st.text(user_input)
-    
-#     response=llm.invoke({'messages':[HumanMessage(content=user_input)]})
-#     ai_message = response['messages'][-1].content
-#     st.session_state['message_history'].append({'role':'assistant','content':ai_message})
-#     with st.chat_message('assistant'):
-#       st.text(ai_message)
-
 import streamlit as st
 from chatbot_logic import llm
 from langchain_core.messages import HumanMessage, AIMessage
